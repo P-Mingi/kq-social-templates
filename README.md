@@ -12,3 +12,5 @@ Formats produits:
 
 Règles: zéro photo d'idol, zéro logo ou pochette, aucun tiret cadratin ni demi-cadratin, aucun chiffre tapé à la main.
 Polices: Unbounded et Inter, licence SIL OFL (fichiers dans assets/).
+
+posts/: un dossier par jour (AAAA-MM-JJ_sujet), avec README.md (Instagram, Reddit, Pinterest: où poster, textes) et les images à côté.
