@@ -15,3 +15,4 @@ Polices: Unbounded et Inter, licence SIL OFL (fichiers dans assets/).
 
 posts/: un dossier par jour (AAAA-MM-JJ_sujet): README.md (Instagram, Reddit, Pinterest: où poster, textes), les images et images.zip (toutes les images d'un coup).
 Style news (22/12/2026): sobre, fond uni, étiquette K-POP NEWS, gros titre, résumé, source en bas, pas de mascotte sur les slides news.
+Couleurs: alternance automatique (`"theme": "auto"`), voir previews/alternance/.

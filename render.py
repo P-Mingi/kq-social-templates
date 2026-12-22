@@ -24,10 +24,9 @@ def page(w, h, bg, inner):
 
 
 def top(t, s):
-    return (f'<div style="display:flex;justify-content:space-between;align-items:center">'
-            f'<div style="display:flex;align-items:center;gap:14px"><img src="{A}logo.png" style="width:52px;height:52px;'
+    return (f'<div style="display:flex;align-items:center;gap:14px"><img src="{A}logo.png" style="width:52px;height:52px;'
             f'border-radius:14px;border:3px solid #fff;box-sizing:border-box"><span style="font-family:U;font-weight:800;'
-            f'font-size:26px">kpopVerse</span></div><span style="font-weight:700;font-size:24px;opacity:.9">{e(s.get("date", ""))}</span></div>')
+            f'font-size:26px">kpopVerse</span></div>')
 
 
 def bottom(t, left, right):
@@ -36,14 +35,15 @@ def bottom(t, left, right):
             f'<span style="font-weight:800;font-size:24px">{e(right)}</span></div>')
 
 
-def label(t, text):
-    return (f'<span style="align-self:flex-start;background:#fff;color:{t["deep"]};padding:10px 20px;border-radius:10px;'
-            f'font-family:U;font-weight:800;font-size:24px;letter-spacing:3px">{e(text)}</span>')
+def label(t, text, date=''):
+    d = f'<span style="font-weight:700;font-size:26px;opacity:.9">{e(date)}</span>' if date else ''
+    return (f'<div style="display:flex;align-items:center;gap:20px"><span style="background:#fff;color:{t["deep"]};'
+            f'padding:10px 20px;border-radius:10px;font-family:U;font-weight:800;font-size:24px;letter-spacing:3px">{e(text)}</span>{d}</div>')
 
 
 def cover(s, t):
     return (f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:40px">'
-            f'{label(t, s.get("tag", "K-POP NEWS"))}'
+            f'{label(t, s.get("tag", "K-POP NEWS"), s.get("date", ""))}'
             f'<div style="font-family:U;font-weight:800;font-size:{s.get("title_size", 92)}px;line-height:1.04;letter-spacing:-2px">{e(s["title"])}</div>'
             f'<div style="width:120px;height:8px;background:#fff;border-radius:4px"></div>'
             f'<div style="font-size:40px;line-height:1.35;font-weight:500;max-width:900px">{e(s["body"])}</div></div>'
@@ -55,7 +55,7 @@ def listing(s, t):
                    f'<div style="font-family:U;font-weight:800;font-size:48px;letter-spacing:-1px">{e(r[0])}</div>'
                    f'<div style="font-size:28px;font-weight:600;margin-top:8px;opacity:.85">{e(r[1])}</div></div>'
                    for r in s['rows'])
-    return (f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:30px">{label(t, s.get("tag", "K-POP NEWS"))}'
+    return (f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:30px">{label(t, s.get("tag", "K-POP NEWS"), s.get("date", ""))}'
             f'<div style="font-family:U;font-weight:800;font-size:80px;line-height:1.02;letter-spacing:-2px">{e(s["title"])}</div>'
             f'<div style="border-top:2px solid rgba(255,255,255,.35)">{rows}</div>'
             f'<div style="font-size:30px;font-weight:500">{e(s.get("note", ""))}</div></div>'
@@ -63,7 +63,7 @@ def listing(s, t):
 
 
 def question(s, t):
-    return (f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:36px">{label(t, s.get("kicker", "YOUR TURN"))}'
+    return (f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:36px">{label(t, s.get("kicker", "YOUR TURN"), s.get("date", ""))}'
             f'<div style="font-family:U;font-weight:800;font-size:88px;line-height:1.05;letter-spacing:-2px">{e(s["question"])}</div>'
             f'<div style="font-size:38px;font-weight:500;line-height:1.35">{e(s.get("sub", ""))}</div></div>'
             f'{bottom(t, "Source: " + s["source"], s["path"])}')
@@ -93,8 +93,14 @@ def main(spec_path, out):
     spec = json.load(open(spec_path))
     os.makedirs(out, exist_ok=True)
     jobs = []
+    first = spec.get('theme', 'auto')
+    if first == 'auto':
+        import datetime
+        day = datetime.date.fromisoformat(spec['id'][:10])
+        first = 'pink' if (day - datetime.date(2026, 12, 22)).days % 2 == 0 else 'violet'
+    other = 'violet' if first == 'pink' else 'pink'
     for i, s in enumerate(spec['instagram'], 1):
-        t = THEMES[s.get('theme', spec['theme'])]
+        t = THEMES[s.get('theme', first if i % 2 else other)]
         jobs.append((page(1080, 1350, t['bg'], KINDS[s['kind']](s, t)), 1080, 1350, f'instagram_slide{i:02d}.jpg'))
     if spec.get('reddit') == 'cover':
         jobs.append((jobs[0][0], 1080, 1350, 'reddit_image.jpg'))
