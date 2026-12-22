@@ -4,7 +4,7 @@
 
 Verdict gardien: PASS.
 
-Pour enregistrer une image sur le téléphone: touche l'image, puis maintiens appuyé > Enregistrer.
+**[Télécharger toutes les images (zip)](https://github.com/P-Mingi/kq-social-templates/raw/main/posts/2026-12-22_news-mbc-collab/images.zip)** : sur iPhone, ouvre le zip dans Fichiers, touche-le pour le décompresser, sélectionne les images > Partager > Enregistrer les images.
 
 ---
 
@@ -28,9 +28,9 @@ Quiz: kpopquiz.org/stray-kids-quiz
 
 **Textes alternatifs**
 ```
-1: News card: Hyunjin x Shotaro, Stray Kids and RIIZE, team up on Dec 31 at the 2026 MBC Music Festival. Source Soompi.
+1: K-pop news, 22 Dec 2026: Hyunjin and Shotaro to share a stage on Dec 31, one of the first special pairings for the 2026 MBC Music Festival. Source Soompi.
 2: The first 3 pairings: Hyunjin x Shotaro, Wooyoung x Bailey, An Yu Jin x Woochan. More to be announced.
-3: Dec 31, 8:50 PM KST. Which song should Hyunjin and Shotaro perform? Comment your pick. kpopquiz.org/stray-kids-quiz
+3: Your turn: which song should Hyunjin and Shotaro perform? The show airs Dec 31 at 8:50 PM KST. kpopquiz.org/stray-kids-quiz
 ```
 
 ---

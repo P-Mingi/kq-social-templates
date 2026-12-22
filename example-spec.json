@@ -1,19 +1,53 @@
 {
-  "id": "2026-12-22_news-mbc-collab",
-  "theme": "pink",
-  "instagram": [
-    {"kind": "cover", "chip": "NEWS", "big": ["HYUNJIN", "x", "SHOTARO"], "big_sub": "Stray Kids  ·  RIIZE",
-     "tag": "YEAR-END STAGE", "title": "Hyunjin and Shotaro team up on Dec 31",
-     "body": "The 2026 MBC Music Festival named its first collab stages. Stray Kids' Hyunjin pairs with RIIZE's Shotaro.",
-     "source": "Soompi, 22 Dec 2026", "quiz": "Stray Kids quiz", "cta": "Swipe for the lineup", "path": "kpopquiz.org/stray-kids-quiz"},
-    {"kind": "list", "chip": "NEWS · 2/3", "title": "The first 3 pairings",
-     "rows": [["Hyunjin x Shotaro", "Stray Kids · RIIZE"], ["Wooyoung x Bailey", "ATEEZ · ALLDAY PROJECT"], ["An Yu Jin x Woochan", "IVE · ALLDAY PROJECT"]],
-     "note": "More collab stages are still to be announced.", "source": "Soompi, 22 Dec 2026"},
-    {"kind": "question", "chip": "NEWS · 3/3", "kicker": "DEC 31, 8:50 PM KST",
-     "question": "Which song should Hyunjin and Shotaro perform?",
-     "sub": "No song is announced yet. Comment your pick.",
-     "source": "Soompi, 22 Dec 2026 · Korea Times, 21 Dec 2026", "path": "kpopquiz.org/stray-kids-quiz"}
-  ],
-  "reddit": "cover",
-  "pinterest": {"theme": "violet", "kicker": "STRAY KIDS QUIZ", "question": "What is the name of their production team?", "path": "kpopquiz.org/stray-kids-quiz"}
+ "id": "2026-12-22_news-mbc-collab",
+ "theme": "pink",
+ "instagram": [
+  {
+   "kind": "cover",
+   "date": "22 Dec 2026",
+   "tag": "K-POP NEWS",
+   "title": "Hyunjin and Shotaro to share a stage on Dec 31",
+   "body": "Stray Kids' Hyunjin and RIIZE's Shotaro are one of the first special pairings for the 2026 MBC Music Festival.",
+   "source": "Soompi, 22 Dec 2026",
+   "cta": "Swipe for the lineup"
+  },
+  {
+   "kind": "list",
+   "date": "22 Dec 2026",
+   "tag": "K-POP NEWS",
+   "title": "The first 3 pairings",
+   "rows": [
+    [
+     "Hyunjin x Shotaro",
+     "Stray Kids · RIIZE"
+    ],
+    [
+     "Wooyoung x Bailey",
+     "ATEEZ · ALLDAY PROJECT"
+    ],
+    [
+     "An Yu Jin x Woochan",
+     "IVE · ALLDAY PROJECT"
+    ]
+   ],
+   "note": "More collab stages are still to be announced.",
+   "source": "Soompi, 22 Dec 2026"
+  },
+  {
+   "kind": "question",
+   "date": "22 Dec 2026",
+   "kicker": "YOUR TURN",
+   "question": "Which song should Hyunjin and Shotaro perform?",
+   "sub": "The show airs Dec 31 at 8:50 PM KST. No song is announced yet. Comment your pick.",
+   "source": "Soompi, Korea Times",
+   "path": "kpopquiz.org/stray-kids-quiz"
+  }
+ ],
+ "reddit": "cover",
+ "pinterest": {
+  "theme": "violet",
+  "kicker": "STRAY KIDS QUIZ",
+  "question": "What is the name of their production team?",
+  "path": "kpopquiz.org/stray-kids-quiz"
+ }
 }

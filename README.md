@@ -13,4 +13,5 @@ Formats produits:
 Règles: zéro photo d'idol, zéro logo ou pochette, aucun tiret cadratin ni demi-cadratin, aucun chiffre tapé à la main.
 Polices: Unbounded et Inter, licence SIL OFL (fichiers dans assets/).
 
-posts/: un dossier par jour (AAAA-MM-JJ_sujet), avec README.md (Instagram, Reddit, Pinterest: où poster, textes) et les images à côté.
+posts/: un dossier par jour (AAAA-MM-JJ_sujet): README.md (Instagram, Reddit, Pinterest: où poster, textes), les images et images.zip (toutes les images d'un coup).
+Style news (22/12/2026): sobre, fond uni, étiquette K-POP NEWS, gros titre, résumé, source en bas, pas de mascotte sur les slides news.
