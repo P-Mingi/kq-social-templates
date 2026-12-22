@@ -4,7 +4,7 @@
 
 Verdict gardien: PASS.
 
-**[Télécharger toutes les images (zip)](https://github.com/P-Mingi/kq-social-templates/raw/main/posts/2026-12-22_news-mbc-collab/images.zip)** : sur iPhone, ouvre le zip dans Fichiers, touche-le pour le décompresser, sélectionne les images > Partager > Enregistrer les images.
+Pour enregistrer une image sur le téléphone: touche l'image, puis maintiens appuyé > Enregistrer.
 
 ---
 

@@ -118,10 +118,6 @@ def main(spec_path, out):
             Image.open(io.BytesIO(pg.screenshot())).convert('RGB').save(os.path.join(out, name), quality=90)
             pg.close()
         b.close()
-    import zipfile
-    with zipfile.ZipFile(os.path.join(out, 'images.zip'), 'w') as z:
-        for _, _, _, name in jobs:
-            z.write(os.path.join(out, name), name)
     print('\n'.join(sorted(os.listdir(out))))
 
 
