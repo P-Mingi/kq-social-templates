@@ -4,6 +4,10 @@
 
 Verdict gardien: PASS.
 
+**Article du jour (salon news):** [article.md](article.md)
+
+Correction du 23/12: Soompi annonce 7 duos, pas 3. La slide 2 n'en montrait que 3: à éviter, une liste partielle doit le dire ("3 of the 7 pairings").
+
 Pour enregistrer une image sur le téléphone: touche l'image, puis maintiens appuyé > Enregistrer.
 
 ---
