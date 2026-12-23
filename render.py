@@ -81,7 +81,7 @@ def pin(s, t):
             f'align-items:center;justify-content:space-between"><span style="font-family:U;font-weight:800;font-size:72px;'
             f'letter-spacing:12px">? ? ?</span><img src="{A}mascot-think.png" style="width:120px;height:120px"></div>'
             f'<div style="margin-top:auto;display:flex;flex-direction:column;gap:16px;position:relative"><span style="font-family:U;'
-            f'font-weight:800;font-size:34px">Answer + free quizzes</span><span style="align-self:flex-start;background:#fff;'
+            f'font-weight:800;font-size:34px">Play free quizzes</span><span style="align-self:flex-start;background:#fff;'
             f'color:{t["bg"]};border-radius:999px;padding:18px 30px;font-size:32px;font-weight:800">{e(s["path"])}</span></div>'
             f'<img src="{A}rabbit.png" style="position:absolute;right:30px;bottom:40px;height:300px">')
 
