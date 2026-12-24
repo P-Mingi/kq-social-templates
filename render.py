@@ -86,7 +86,19 @@ def pin(s, t):
             f'<img src="{A}rabbit.png" style="position:absolute;right:30px;bottom:40px;height:300px">')
 
 
-KINDS = {'cover': cover, 'list': listing, 'question': question}
+def versus(s, t):
+    card = lambda x, k: (f'<div style="background:#fff;color:{t["deep"]};border-radius:28px;padding:34px 40px;display:flex;'
+                         f'align-items:center;gap:28px"><span style="font-family:U;font-weight:800;font-size:40px;opacity:.5">{k}</span>'
+                         f'<div><div style="font-family:U;font-weight:800;font-size:54px;letter-spacing:-1px;line-height:1.05">{e(x[0])}</div>'
+                         f'<div style="font-size:26px;font-weight:600;margin-top:6px;opacity:.75">{e(x[1])}</div></div></div>')
+    return (f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:30px">{label(t, s.get("kicker", "THIS OR THAT"), s.get("date", ""))}'
+            f'<div style="font-family:U;font-weight:800;font-size:64px;line-height:1.05;letter-spacing:-1px">{e(s["question"])}</div>'
+            f'{card(s["a"], "A")}<div style="text-align:center;font-family:U;font-weight:800;font-size:34px">OR</div>{card(s["b"], "B")}'
+            f'<div style="font-size:30px;font-weight:500">{e(s.get("sub", ""))}</div></div>'
+            f'{bottom(t, s.get("left", ""), s.get("right", "Swipe"))}')
+
+
+KINDS = {'cover': cover, 'list': listing, 'question': question, 'versus': versus}
 
 
 def main(spec_path, out):

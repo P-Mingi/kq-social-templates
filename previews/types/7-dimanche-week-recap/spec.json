@@ -1,0 +1,45 @@
+{
+ "id": "2027-01-03_recap",
+ "instagram": [
+  {
+   "kind": "cover",
+   "tag": "WEEK IN K-POP",
+   "title": "3 stories you should not miss this week",
+   "body": "The news we covered, in one swipe.",
+   "source": "Soompi, Korea Times",
+   "cta": "Swipe"
+  },
+  {
+   "kind": "list",
+   "tag": "THIS WEEK",
+   "title": "The recap",
+   "rows": [
+    [
+     "MBC Music Festival",
+     "First collab stages named for Dec 31"
+    ],
+    [
+     "Lee Know",
+     "Solo album KNOW out Jan 19"
+    ],
+    [
+     "IVE",
+     "Two shows at MUFG Stadium in July 2027"
+    ]
+   ],
+   "note": "",
+   "source": "Soompi, Korea Times"
+  },
+  {
+   "kind": "question",
+   "kicker": "YOUR TURN",
+   "question": "Which story are you most excited about?",
+   "sub": "Comment 1, 2 or 3.",
+   "source": "Soompi, Korea Times",
+   "path": "kpopquiz.org"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": null
+}

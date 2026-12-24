@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-28_quiz",
+ "instagram": [
+  {
+   "kind": "cover",
+   "tag": "K-POP QUIZ",
+   "title": "Only real STAY get 4/4",
+   "body": "Four Stray Kids deep cuts. Answer in your head, swipe to check.",
+   "source": "on each answer slide",
+   "cta": "Swipe to start"
+  },
+  {
+   "kind": "list",
+   "tag": "QUESTION 1",
+   "title": "Which company formed Stray Kids?",
+   "rows": [
+    [
+     "A. SM Entertainment",
+     ""
+    ],
+    [
+     "B. JYP Entertainment",
+     ""
+    ],
+    [
+     "C. YG Entertainment",
+     ""
+    ],
+    [
+     "D. HYBE",
+     ""
+    ]
+   ],
+   "note": "Through a 2017 survival show.",
+   "source": "Korea Times"
+  },
+  {
+   "kind": "question",
+   "kicker": "ANSWER 1",
+   "question": "B. JYP Entertainment",
+   "sub": "JYP's new boy band came out of the 2017 Mnet survival show, also called Stray Kids.",
+   "source": "Korea Times",
+   "path": "Swipe"
+  },
+  {
+   "kind": "list",
+   "tag": "QUESTION 2",
+   "title": "Who forms 3Racha?",
+   "rows": [
+    [
+     "A. Bang Chan, Changbin, Han",
+     ""
+    ],
+    [
+     "B. Lee Know, Hyunjin, Felix",
+     ""
+    ],
+    [
+     "C. Seungmin, I.N, Han",
+     ""
+    ],
+    [
+     "D. Bang Chan, Felix, Changbin",
+     ""
+    ]
+   ],
+   "note": "",
+   "source": "Korea Times, Soompi"
+  },
+  {
+   "kind": "question",
+   "kicker": "ANSWER 2",
+   "question": "A. Bang Chan, Changbin, Han",
+   "sub": "The trio formed 3Racha as trainees to make their own music.",
+   "source": "Korea Times, Soompi",
+   "path": "Comment your score /4"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": null
+}

@@ -1,0 +1,66 @@
+{
+ "id": "2027-01-02_timeline",
+ "instagram": [
+  {
+   "kind": "cover",
+   "tag": "PUT IT IN ORDER",
+   "title": "Sort these 4 Stray Kids releases",
+   "body": "Oldest to newest. Comment your order, then swipe.",
+   "source": "Wikipedia",
+   "cta": "Swipe"
+  },
+  {
+   "kind": "list",
+   "tag": "YOUR TURN",
+   "title": "Oldest to newest?",
+   "rows": [
+    [
+     "A. ODDINARY",
+     ""
+    ],
+    [
+     "B. I am NOT",
+     ""
+    ],
+    [
+     "C. NOEASY",
+     ""
+    ],
+    [
+     "D. Clé 1: MIROH",
+     ""
+    ]
+   ],
+   "note": "Comment your order, like B A D C.",
+   "source": "Wikipedia"
+  },
+  {
+   "kind": "list",
+   "tag": "ANSWER",
+   "title": "B, D, C, A",
+   "rows": [
+    [
+     "I am NOT",
+     "March 2018"
+    ],
+    [
+     "Clé 1: MIROH",
+     "March 2019"
+    ],
+    [
+     "NOEASY",
+     "August 2021"
+    ],
+    [
+     "ODDINARY",
+     "March 2022"
+    ]
+   ],
+   "note": "",
+   "source": "Wikipedia"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": null
+}

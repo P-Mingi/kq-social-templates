@@ -1,0 +1,47 @@
+{
+ "id": "2027-01-01_tot",
+ "instagram": [
+  {
+   "kind": "cover",
+   "tag": "THIS OR THAT",
+   "title": "Stray Kids edition: 3 impossible choices",
+   "body": "Pick A or B each round. Comment your 3 letters.",
+   "source": "Stray Kids discography",
+   "cta": "Swipe to play"
+  },
+  {
+   "kind": "versus",
+   "kicker": "ROUND 1",
+   "question": "Which title track?",
+   "a": [
+    "God's Menu",
+    "GO LIVE"
+   ],
+   "b": [
+    "MANIAC",
+    "ODDINARY"
+   ],
+   "sub": "Comment A or B.",
+   "left": "Round 1 of 3"
+  },
+  {
+   "kind": "versus",
+   "kicker": "ROUND 2",
+   "question": "Which title track?",
+   "a": [
+    "Back Door",
+    "IN LIFE"
+   ],
+   "b": [
+    "Thunderous",
+    "NOEASY"
+   ],
+   "sub": "Comment A or B.",
+   "left": "Round 2 of 3",
+   "right": "kpopquiz.org/stray-kids-quiz"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": null
+}
