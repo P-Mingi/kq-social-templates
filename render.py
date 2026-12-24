@@ -1,7 +1,9 @@
 """kpopquiz.org social templates. Usage: python3 render.py spec.json outdir
 spec = {"id": "2026-12-22_news-mbc-collab", "theme": "pink"|"violet",
         "instagram": [slide, ...], "pinterest": pin or null, "reddit": "cover"|null}
-slide kinds: cover, list, question. See example-spec.json."""
+slide kinds: cover, list, question, versus, dyk_cover, dyk_fact, guess_cover, guess_clues, guess_reveal,
+tot_cover, tot_round, order_cover, order_tiles, order_timeline, week_cover, week_list, week_vote.
+Models per weekday: previews/types/*/spec.json. Daily routine: ROUTINE.md."""
 import sys, os, json, io, html, glob
 from playwright.sync_api import sync_playwright
 from PIL import Image
