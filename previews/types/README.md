@@ -47,17 +47,21 @@ Règles communes: chaque fait a sa source (admise), titres de chansons seulement
 **Dimanche, Week in K-pop**
 ![recap](7-dimanche-week-recap/apercu.jpg)
 
-## Vidéo verticale (prototype du 24/12, à valider)
+## Vidéo verticale (validée le 24/12/2026)
 
-Une vidéo originale par jour, tirée du post du jour, 1080x1920, 13 à 16 secondes, sans son. Le même fichier part sur 4 plateformes. Rendu: `python3 video.py spec.json dossier` (liste des scènes dans le champ "video" du spec).
+Une vidéo originale par jour, tirée du post du jour, 1080x1920, 11 à 16 secondes, sans son. Le même fichier part sur 4 plateformes. Rendu: `python3 video.py spec.json dossier` (liste des scènes dans le champ "video" du spec du jour).
 
-**Jeudi, Guess the group** (15 s: accroche, les 3 indices un par un, compte à rebours 3 2 1, réponse): [voir la vidéo](4-jeudi-guess-the-group/video_9x16.mp4)
-![guess video](4-jeudi-guess-the-group/apercu-video.jpg)
+| Jour | Vidéo | Aperçu |
+|---|---|---|
+| Lundi, Quiz | [15 s](1-lundi-quiz/video_9x16.mp4): accroche, question 1 avec compte à rebours, réponse, question 2, réponse | ![](1-lundi-quiz/apercu-video.jpg) |
+| Mardi, News | [14 s](2-mardi-news/video_9x16.mp4): titre, faits clés un par un, question aux fans | ![](2-mardi-news/apercu-video.jpg) |
+| Mercredi, Did you know | [13 s](3-mercredi-did-you-know/video_9x16.mp4): accroche, puis 3 faits | ![](3-mercredi-did-you-know/apercu-video.jpg) |
+| Jeudi, Guess the group | [15 s](4-jeudi-guess-the-group/video_9x16.mp4): accroche, 3 indices un par un, compte à rebours, réponse | ![](4-jeudi-guess-the-group/apercu-video.jpg) |
+| Vendredi, This or That | [14 s](5-vendredi-this-or-that/video_9x16.mp4): accroche, duels avec une barre qui se vide, appel au commentaire | ![](5-vendredi-this-or-that/apercu-video.jpg) |
+| Samedi, Put it in order | [12 s](6-samedi-timeline/video_9x16.mp4): accroche, liste mélangée avec compte à rebours, frise qui se remplit | ![](6-samedi-timeline/apercu-video.jpg) |
+| Dimanche, Week in K-pop | [11 s](7-dimanche-week-recap/video_9x16.mp4): accroche, les 3 news une par une, vote | ![](7-dimanche-week-recap/apercu-video.jpg) |
 
-**Vendredi, This or That** (14 s: accroche, 2 duels avec une barre qui se vide en 4 s, appel au commentaire): [voir la vidéo](5-vendredi-this-or-that/video_9x16.mp4)
-![tot video](5-vendredi-this-or-that/apercu-video.jpg)
-
-Zones sûres respectées: rien sous les 170 px du haut, les 440 px du bas, les 150 px de droite (boutons et légende des apps).
+Zones sûres respectées: rien sous les 170 px du haut, les 440 px du bas, les 150 px de droite (boutons et légende des apps). Jamais "Swipe" dans une vidéo.
 
 ### Où poster la vidéo (même fichier, propre, sans filigrane)
 | Plateforme | Où | Son | Texte |
@@ -69,5 +73,3 @@ Zones sûres respectées: rien sous les 170 px du haut, les 440 px du bas, les 1
 | YouTube Shorts | + > Short > importer | son de la bibliothèque de l'app | titre = la question, description avec le lien quiz |
 
 Règles: on poste toujours le fichier depuis GitHub, jamais une vidéo retéléchargée d'une autre app. Jamais de son extrait d'un clip. Le contenu des autres seulement via Duet, Stitch, Remix, ou avec leur accord et un vrai apport (réaction, voix off).
-
-Après validation: vidéo pour les 7 types (quiz lundi, news mardi, did you know mercredi, put it in order samedi, recap dimanche à faire) et ajout à la tâche du matin.

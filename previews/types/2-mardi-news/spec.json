@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-29_news",
+ "theme": "auto",
+ "instagram": [
+  {
+   "kind": "cover",
+   "date": "24 Dec 2026",
+   "tag": "K-POP NEWS",
+   "title": "IVE book two MUFG Stadium shows in Tokyo",
+   "body": "The group will play Japan's National Stadium in Tokyo on July 3 and 4, 2027.",
+   "source": "Korea Herald, Sports Kyunghyang",
+   "cta": "Swipe for the details"
+  },
+  {
+   "kind": "list",
+   "date": "24 Dec 2026",
+   "tag": "K-POP NEWS",
+   "title": "Key facts",
+   "rows": [
+    [
+     "July 3 and 4, 2027",
+     "Two stand-alone concerts"
+    ],
+    [
+     "MUFG Stadium",
+     "Japan's National Stadium, Tokyo"
+    ],
+    [
+     "About 67,000 seats",
+     "Venue capacity"
+    ],
+    [
+     "Debut: Dec 2021",
+     "Tokyo Dome followed in 2024"
+    ]
+   ],
+   "note": "A teaser with AND MORE hints at more.",
+   "source": "Korea Herald, Sports Kyunghyang"
+  },
+  {
+   "kind": "question",
+   "date": "24 Dec 2026",
+   "kicker": "YOUR TURN",
+   "question": "Which IVE song do you want to hear in Tokyo?",
+   "sub": "Comment your pick for the July shows.",
+   "source": "Korea Herald, Sports Kyunghyang",
+   "path": "kpopquiz.org/ive-quiz"
+  }
+ ],
+ "reddit": null,
+ "pinterest": null,
+ "video": [
+  {
+   "ig": 1,
+   "dur": 3
+  },
+  {
+   "ig": 2,
+   "dur": 1.8,
+   "set": {
+    "show": 1
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 1.8,
+   "set": {
+    "show": 2
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 1.8,
+   "set": {
+    "show": 3
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 3
+  },
+  {
+   "ig": 3,
+   "dur": 3
+  }
+ ]
+}

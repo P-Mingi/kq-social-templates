@@ -60,5 +60,44 @@
  ],
  "theme": "auto",
  "reddit": null,
- "pinterest": null
+ "pinterest": null,
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "body": "Oldest to newest. Comment your order before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 3,
+   "fx": "countdown"
+  },
+  {
+   "ig": 3,
+   "dur": 1.2,
+   "set": {
+    "show": 1
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 1.2,
+   "set": {
+    "show": 2
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 1.2,
+   "set": {
+    "show": 3
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 2.5
+  }
+ ]
 }

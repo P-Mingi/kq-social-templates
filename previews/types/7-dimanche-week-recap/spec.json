@@ -43,5 +43,36 @@
  ],
  "theme": "auto",
  "reddit": null,
- "pinterest": null
+ "pinterest": null,
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "body": "The news we covered this week."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 1.6,
+   "set": {
+    "show": 1
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 1.6,
+   "set": {
+    "show": 2
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.5
+  },
+  {
+   "ig": 3,
+   "dur": 3
+  }
+ ]
 }

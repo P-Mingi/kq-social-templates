@@ -78,5 +78,32 @@
  ],
  "theme": "auto",
  "reddit": null,
- "pinterest": null
+ "pinterest": null,
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "body": "Four Stray Kids deep cuts. Answer before the countdown ends."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 3,
+   "fx": "countdown"
+  },
+  {
+   "ig": 3,
+   "dur": 3
+  },
+  {
+   "ig": 4,
+   "dur": 3,
+   "fx": "countdown"
+  },
+  {
+   "ig": 5,
+   "dur": 3.5
+  }
+ ]
 }

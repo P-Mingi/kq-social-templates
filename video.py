@@ -26,7 +26,7 @@ def main(spec_path, out):
         else:
             n = k + 1; s = sc['slide']
         t = R.THEMES[s.get('theme', first if n % 2 else other)]
-        for key in ('cta', 'right'):  # no "Swipe" in a video
+        for key in ('cta', 'right', 'path'):  # no "Swipe" in a video
             if s.get(key, 'Swipe').startswith('Swipe'):
                 s[key] = 'kpopquiz.org'
         r = R.KINDS[s['kind']](s, t)

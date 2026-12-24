@@ -53,15 +53,18 @@ def cover(s, t):
             f'{bottom(t, "Source: " + s["source"], s.get("cta", "Swipe"))}')
 
 
+vis = lambda i, s: 'visibility:hidden;' if i > s.get('show', 99) else ''
+
+
 def listing(s, t):
-    rows = ''.join(f'<div style="padding:26px 0;border-bottom:2px solid rgba(255,255,255,.35)">'
+    rows = ''.join(f'<div style="{vis(i, s)}padding:26px 0;border-bottom:2px solid rgba(255,255,255,.35)">'
                    f'<div style="font-family:U;font-weight:800;font-size:48px;letter-spacing:-1px">{e(r[0])}</div>'
                    f'<div style="font-size:28px;font-weight:600;margin-top:8px;opacity:.85">{e(r[1])}</div></div>'
-                   for r in s['rows'])
+                   for i, r in enumerate(s['rows'], 1))
     return (f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:30px">{label(t, s.get("tag", "K-POP NEWS"), s.get("date", ""))}'
             f'<div style="font-family:U;font-weight:800;font-size:80px;line-height:1.02;letter-spacing:-2px">{e(s["title"])}</div>'
             f'<div style="border-top:2px solid rgba(255,255,255,.35)">{rows}</div>'
-            f'<div style="font-size:30px;font-weight:500">{e(s.get("note", ""))}</div></div>'
+            f'{badge(s["badge"], t) if s.get("badge") else f"""<div style="font-size:30px;font-weight:500">{e(s.get("note", ""))}</div>"""}</div>'
             f'{bottom(t, "Source: " + s["source"], s.get("right", "Swipe"))}')
 
 
@@ -233,15 +236,15 @@ def order_tiles(s, t):
                    f'<span style="font-family:U;font-weight:800;font-size:50px;letter-spacing:-1px">{e(r[1])}</span></div>'
                    for i, r in enumerate(s['items']))
     return (t['bg'], f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:30px">{chip(s.get("tag", "YOUR TURN"), "#fff", t["deep"])}'
-            f'{U(84, s["title"])}{rows}<div style="font-size:32px;font-weight:500;margin-top:10px">{e(s.get("note", ""))}</div></div>'
+            f'{U(84, s["title"])}{rows}{badge(s["badge"], t) if s.get("badge") else f"""<div style="font-size:32px;font-weight:500;margin-top:10px">{e(s.get("note", ""))}</div>"""}</div>'
             f'{foot("Source: " + s["source"], s.get("right", "Swipe"))}')
 
 
 def order_timeline(s, t):
-    rows = ''.join(f'<div style="position:relative;padding:0 0 46px 70px"><span style="position:absolute;left:-15px;top:6px;width:34px;height:34px;'
+    rows = ''.join(f'<div style="{vis(i, s)}position:relative;padding:0 0 46px 70px"><span style="position:absolute;left:-15px;top:6px;width:34px;height:34px;'
                    f'border-radius:50%;background:#fff;box-shadow:0 0 0 10px {t["bg"]}"></span>'
                    f'<div style="font-family:U;font-weight:800;font-size:30px;color:{t["hi"]};letter-spacing:2px">{e(r[1]).upper()}</div>'
-                   f'{U(60, r[0], "margin-top:10px")}</div>' for r in s['rows'])
+                   f'{U(60, r[0], "margin-top:10px")}</div>' for i, r in enumerate(s['rows'], 1))
     return (t['bg'], f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:40px">'
             f'<div style="display:flex;align-items:center;gap:24px">{chip(s.get("tag", "ANSWER"), "#fff", t["deep"])}'
             f'<span style="font-family:U;font-weight:800;font-size:56px">{e(s["answer"])}</span></div>'
@@ -265,7 +268,7 @@ def week_cover(s, t):
 
 
 def week_list(s, t):
-    rows = ''.join(f'<div style="display:flex;gap:34px;align-items:center;padding:34px 0;border-bottom:2px solid rgba(0,0,0,.12)">'
+    rows = ''.join(f'<div style="{vis(i, s)}display:flex;gap:34px;align-items:center;padding:34px 0;border-bottom:2px solid rgba(0,0,0,.12)">'
                    f'<span style="flex:none;width:130px;height:130px;border-radius:24px;background:{t["bg"]};color:#fff;display:flex;'
                    f'align-items:center;justify-content:center;font-family:U;font-weight:800;font-size:72px">{i}</span>'
                    f'<div>{U(54, r[0])}<div style="font-size:32px;font-weight:600;margin-top:10px;opacity:.8">{e(r[1])}</div></div></div>'

@@ -36,5 +36,23 @@
  ],
  "theme": "auto",
  "reddit": null,
- "pinterest": null
+ "pinterest": null,
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5
+  },
+  {
+   "ig": 2,
+   "dur": 3.5
+  },
+  {
+   "ig": 3,
+   "dur": 3.5
+  },
+  {
+   "ig": 4,
+   "dur": 3.5
+  }
+ ]
 }
