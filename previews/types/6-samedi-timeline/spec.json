@@ -1,8 +1,8 @@
 {
- "id": "2027-01-02_timeline",
+ "id": "2027-01-02_order",
  "instagram": [
   {
-   "kind": "cover",
+   "kind": "order_cover",
    "tag": "PUT IT IN ORDER",
    "title": "Sort these 4 Stray Kids releases",
    "body": "Oldest to newest. Comment your order, then swipe.",
@@ -10,34 +10,32 @@
    "cta": "Swipe"
   },
   {
-   "kind": "list",
-   "tag": "YOUR TURN",
+   "kind": "order_tiles",
    "title": "Oldest to newest?",
-   "rows": [
+   "items": [
     [
-     "A. ODDINARY",
-     ""
+     "A",
+     "ODDINARY"
     ],
     [
-     "B. I am NOT",
-     ""
+     "B",
+     "I am NOT"
     ],
     [
-     "C. NOEASY",
-     ""
+     "C",
+     "NOEASY"
     ],
     [
-     "D. Clé 1: MIROH",
-     ""
+     "D",
+     "Clé 1: MIROH"
     ]
    ],
    "note": "Comment your order, like B A D C.",
    "source": "Wikipedia"
   },
   {
-   "kind": "list",
-   "tag": "ANSWER",
-   "title": "B, D, C, A",
+   "kind": "order_timeline",
+   "answer": "B, D, C, A",
    "rows": [
     [
      "I am NOT",
@@ -56,8 +54,8 @@
      "March 2022"
     ]
    ],
-   "note": "",
-   "source": "Wikipedia"
+   "source": "Wikipedia",
+   "right": "kpopquiz.org/stray-kids-quiz"
   }
  ],
  "theme": "auto",

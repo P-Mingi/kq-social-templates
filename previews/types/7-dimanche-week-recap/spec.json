@@ -1,18 +1,17 @@
 {
- "id": "2027-01-03_recap",
+ "id": "2027-01-03_week",
  "instagram": [
   {
-   "kind": "cover",
-   "tag": "WEEK IN K-POP",
-   "title": "3 stories you should not miss this week",
+   "kind": "week_cover",
+   "date": "Dec 22 to 28",
+   "title": "3 stories not to miss",
    "body": "The news we covered, in one swipe.",
    "source": "Soompi, Korea Times",
    "cta": "Swipe"
   },
   {
-   "kind": "list",
-   "tag": "THIS WEEK",
-   "title": "The recap",
+   "kind": "week_list",
+   "date": "Dec 22 to 28",
    "rows": [
     [
      "MBC Music Festival",
@@ -24,16 +23,19 @@
     ],
     [
      "IVE",
-     "Two shows at MUFG Stadium in July 2027"
+     "Two shows at MUFG Stadium, July 2027"
     ]
    ],
-   "note": "",
    "source": "Soompi, Korea Times"
   },
   {
-   "kind": "question",
-   "kicker": "YOUR TURN",
+   "kind": "week_vote",
    "question": "Which story are you most excited about?",
+   "options": [
+    "MBC Music Festival",
+    "Lee Know solo",
+    "IVE stadium"
+   ],
    "sub": "Comment 1, 2 or 3.",
    "source": "Soompi, Korea Times",
    "path": "kpopquiz.org"

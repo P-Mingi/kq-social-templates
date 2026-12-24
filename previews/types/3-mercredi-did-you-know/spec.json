@@ -2,28 +2,36 @@
  "id": "2026-12-30_dyk",
  "instagram": [
   {
-   "kind": "cover",
-   "tag": "DID YOU KNOW",
+   "kind": "dyk_cover",
    "title": "3 BTS facts most fans miss",
-   "body": "Books, nicknames and the stories behind the songs. All sourced.",
+   "body": "A stage name, a short story, a band name. All sourced.",
    "source": "on each slide",
    "cta": "Swipe"
   },
   {
-   "kind": "question",
-   "kicker": "FACT 1/3",
-   "question": "RM rapped as Runch Randa",
-   "sub": "That was his name in the underground hip-hop scene, before BTS.",
+   "kind": "dyk_fact",
+   "n": "01",
+   "title": "RM rapped as Runch Randa",
+   "body": "That was his name in the underground hip-hop scene, before BTS.",
    "source": "Korea Times",
-   "path": "Swipe"
+   "left": "Fact 1 of 3"
   },
   {
-   "kind": "question",
-   "kicker": "FACT 2/3",
-   "question": "Spring Day comes from a short story",
-   "sub": "Its music video draws on The Ones Who Walk Away from Omelas.",
+   "kind": "dyk_fact",
+   "n": "02",
+   "title": "Spring Day comes from a short story",
+   "body": "Its music video draws on The Ones Who Walk Away from Omelas.",
    "source": "Soompi",
-   "path": "kpopquiz.org/bts-trivia"
+   "left": "Fact 2 of 3"
+  },
+  {
+   "kind": "dyk_fact",
+   "n": "03",
+   "title": "BTS stands for Bangtan Sonyeondan",
+   "body": "In English: Bulletproof Boy Scouts.",
+   "source": "Wikipedia",
+   "left": "Fact 3 of 3",
+   "right": "kpopquiz.org/bts-trivia"
   }
  ],
  "theme": "auto",

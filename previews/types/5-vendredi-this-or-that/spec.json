@@ -2,15 +2,14 @@
  "id": "2027-01-01_tot",
  "instagram": [
   {
-   "kind": "cover",
-   "tag": "THIS OR THAT",
-   "title": "Stray Kids edition: 3 impossible choices",
-   "body": "Pick A or B each round. Comment your 3 letters.",
-   "source": "Stray Kids discography",
+   "kind": "tot_cover",
+   "tag": "STRAY KIDS EDITION",
+   "title": "3 impossible choices. Comment your 3 letters.",
+   "left": "Pick A or B each round",
    "cta": "Swipe to play"
   },
   {
-   "kind": "versus",
+   "kind": "tot_round",
    "kicker": "ROUND 1",
    "question": "Which title track?",
    "a": [
@@ -25,7 +24,7 @@
    "left": "Round 1 of 3"
   },
   {
-   "kind": "versus",
+   "kind": "tot_round",
    "kicker": "ROUND 2",
    "question": "Which title track?",
    "a": [

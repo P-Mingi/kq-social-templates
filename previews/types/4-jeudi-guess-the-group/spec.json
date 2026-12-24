@@ -2,39 +2,28 @@
  "id": "2026-12-31_guess",
  "instagram": [
   {
-   "kind": "cover",
+   "kind": "guess_cover",
    "tag": "GUESS THE GROUP",
    "title": "3 clues. One group. Can you get it?",
-   "body": "Read the clues, comment your guess, then swipe for the answer.",
+   "body": "Read the clues, comment your guess, then swipe.",
    "source": "Korea Times, Soompi",
    "cta": "Swipe for the clues"
   },
   {
-   "kind": "list",
-   "tag": "CLUES",
+   "kind": "guess_clues",
    "title": "Who are we?",
-   "rows": [
-    [
-     "Clue 1",
-     "Our company is JYP Entertainment"
-    ],
-    [
-     "Clue 2",
-     "We came out of a 2017 survival show"
-    ],
-    [
-     "Clue 3",
-     "Our first Billboard 200 entry went to No. 1"
-    ]
+   "clues": [
+    "Our company is JYP Entertainment",
+    "We came out of a 2017 survival show",
+    "Our first Billboard 200 entry went to No. 1"
    ],
    "note": "Comment your guess before you swipe.",
    "source": "Korea Times, Soompi"
   },
   {
-   "kind": "question",
-   "kicker": "ANSWER",
-   "question": "Stray Kids",
-   "sub": "ODDINARY entered the Billboard 200 at No. 1 in March 2022.",
+   "kind": "guess_reveal",
+   "answer": "Stray Kids",
+   "fact": "ODDINARY entered the Billboard 200 at No. 1 in March 2022.",
    "source": "Soompi",
    "path": "kpopquiz.org/stray-kids-quiz"
   }

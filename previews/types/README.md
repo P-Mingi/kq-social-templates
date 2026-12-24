@@ -1,6 +1,16 @@
 # Types de contenu: un par jour, en rotation (proposition du 24/12/2026)
 
-L'article news (`article.md`) reste quotidien. Instagram, Reddit et Pinterest changent de type chaque jour de la semaine. Même style sobre, alternance rose/violet automatique.
+L'article news (`article.md`) reste quotidien. Instagram, Reddit et Pinterest changent de type chaque jour de la semaine. Chaque type a sa propre UI (v2 du 24/12), l'alternance rose/violet par slide et par jour reste automatique.
+
+| Type | UI |
+|---|---|
+| Quiz (lundi) | Style news actuel (inchangé) |
+| News (mardi) | Style news actuel (inchangé) |
+| Did you know | Fond papier clair, énorme numéro en contour (01, 02, 03), source en étiquette colorée |
+| Guess the group | Fond sombre "mystère", grand ? en filigrane, indices en tuiles numérotées, réponse avec tampon ANSWER |
+| This or That | Écran coupé en deux couleurs, A en haut, B en bas, rond VS au milieu |
+| Put it in order | Cartes blanches inclinées, puis frise verticale avec les dates |
+| Week in K-pop | Fond papier avec bandeau titre "The week in K-pop", grands numéros 1 2 3, vote en boutons |
 
 | Jour | Type | Instagram | Reddit r/kpop_Verse | Pinterest |
 |---|---|---|---|---|
@@ -22,7 +32,7 @@ Règles communes: chaque fait a sa source (admise), titres de chansons seulement
 **Mardi, News** (post réel du 24/12)
 ![news](2-mardi-news/apercu.jpg)
 
-**Mercredi, Did you know** (3 premières slides sur 4)
+**Mercredi, Did you know**
 ![dyk](3-mercredi-did-you-know/apercu.jpg)
 
 **Jeudi, Guess the group**
