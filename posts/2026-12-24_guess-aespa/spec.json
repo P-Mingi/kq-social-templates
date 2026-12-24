@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-24_guess-aespa",
+ "instagram": [
+  {
+   "kind": "guess_cover",
+   "tag": "GUESS THE GROUP",
+   "title": "3 clues. One group. Can you get it?",
+   "body": "Read the clues, comment your guess, then swipe.",
+   "source": "Wikipedia",
+   "cta": "Swipe for the clues"
+  },
+  {
+   "kind": "guess_clues",
+   "title": "Who are we?",
+   "clues": [
+    "We debuted in November 2020",
+    "The first Korean girl group to perform at Macy's parade",
+    "Our company is SM Entertainment"
+   ],
+   "note": "Comment your guess before you swipe.",
+   "source": "Wikipedia"
+  },
+  {
+   "kind": "guess_reveal",
+   "answer": "aespa",
+   "fact": "They debuted on November 17, 2020, with the single Black Mamba.",
+   "source": "Wikipedia",
+   "path": "kpopquiz.org/aespa-quiz"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": {
+  "kicker": "GUESS THE GROUP",
+  "question": "Debut Nov 2020, SM Entertainment, a Macy's parade first. Who are they?",
+  "path": "kpopquiz.org",
+  "size": 70
+ },
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "body": "Read the clues, comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.0,
+   "set": {
+    "show": 1,
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.0,
+   "set": {
+    "show": 2,
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.4,
+   "set": {
+    "show": 3,
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 3,
+   "fx": "countdown",
+   "set": {
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 3.5
+  }
+ ]
+}
