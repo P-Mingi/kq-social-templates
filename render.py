@@ -18,10 +18,11 @@ FONTS = (f'<style>@font-face{{font-family:U;font-weight:800;src:url({A}unb800.wo
 e = html.escape
 
 
-def page(w, h, bg, inner):
+def page(w, h, bg, inner, pad=(60, 72, 56, 72)):
+    pt, pr, pb, pl = pad
     return (f'<!doctype html><html><head><meta charset="utf-8">{FONTS}</head><body>'
-            f'<div style="width:{w}px;height:{h}px;box-sizing:border-box;overflow:hidden;position:relative;'
-            f'background:{bg};font-family:I,sans-serif;color:#fff;padding:60px 72px 56px;display:flex;flex-direction:column">'
+            f'<div style="width:{w}px;height:{h}px;box-sizing:border-box;overflow:hidden;position:relative;--pt:{pt}px;--pr:{pr}px;--pb:{pb}px;--pl:{pl}px;'
+            f'background:{bg};font-family:I,sans-serif;color:#fff;padding:{pt}px {pr}px {pb}px {pl}px;display:flex;flex-direction:column">'
             f'{inner}</div></body></html>')
 
 
@@ -153,15 +154,23 @@ def guess_cover(s, t):
             f'{foot("Source: " + s["source"], s.get("cta", "Swipe"))}</div>')
 
 
+def badge(n, t):  # countdown circle used by video.py
+    return (f'<div style="align-self:center;width:170px;height:170px;border-radius:50%;background:#fff;color:{t["deep"]};display:flex;'
+            f'align-items:center;justify-content:center;font-family:U;font-weight:800;font-size:104px;margin-top:10px;'
+            f'box-shadow:0 0 0 14px rgba(255,255,255,.3)">{n}</div>')
+
+
 def guess_clues(s, t):
-    tiles = ''.join(f'<div style="display:flex;gap:30px;align-items:center;background:rgba(255,255,255,.07);border:2px solid '
+    note = f'<div style="font-size:32px;font-weight:500;opacity:.85">{e(s.get("note", ""))}</div>'
+    show = s.get('show', 99)
+    tiles = ''.join(f'<div style="visibility:{"visible" if i <= show else "hidden"};display:flex;gap:30px;align-items:center;background:rgba(255,255,255,.07);border:2px solid '
                     f'rgba(255,255,255,.22);border-radius:26px;padding:32px 34px"><span style="flex:none;width:84px;height:84px;'
                     f'border-radius:50%;background:{t["bg"]};display:flex;align-items:center;justify-content:center;font-family:U;'
                     f'font-weight:800;font-size:40px">{i}</span><span style="font-size:40px;font-weight:600;line-height:1.25">{e(c)}</span></div>'
                     for i, c in enumerate(s['clues'], 1))
     return (t['deep'], f'{top(t, s)}<div style="margin:auto 0;display:flex;flex-direction:column;gap:30px">'
             f'{chip(s.get("tag", "CLUES"), t["hi"], t["deep"])}{U(90, s["title"])}{tiles}'
-            f'<div style="font-size:32px;font-weight:500;opacity:.85">{e(s.get("note", ""))}</div></div>'
+            f'{badge(s["badge"], t) if s.get("badge") else note}</div>'
             f'{foot("Source: " + s["source"], s.get("right", "Swipe"))}')
 
 
@@ -182,8 +191,8 @@ def _split(t, top_html, bot_html, mid='VS', ft=''):
             f'<div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;'
             f'background:#fff;color:{t["deep"]};display:flex;align-items:center;justify-content:center;font-family:U;font-weight:800;'
             f'font-size:52px;z-index:2;box-shadow:0 0 0 14px rgba(255,255,255,.25)">{mid}</div>'
-            f'<div style="position:absolute;left:72px;right:72px;top:60px;height:515px;display:flex;flex-direction:column">{top_html}</div>'
-            f'<div style="position:absolute;left:72px;right:72px;top:785px;bottom:56px;display:flex;flex-direction:column">{bot_html}<div style="flex:1"></div>{ft}</div>')
+            f'<div style="position:absolute;left:var(--pl);right:var(--pr);top:var(--pt);bottom:calc(50% + 100px);display:flex;flex-direction:column">{top_html}</div>'
+            f'<div style="position:absolute;left:var(--pl);right:var(--pr);top:calc(50% + 110px);bottom:var(--pb);display:flex;flex-direction:column">{bot_html}<div style="flex:1"></div>{ft}</div>')
 
 
 def tot_cover(s, t):
@@ -242,7 +251,7 @@ def order_timeline(s, t):
 
 # Week in K-pop: paper page with a coloured masthead, big numbered stories
 def _mast(t, s):
-    return (f'<div style="margin:-60px -72px 0;padding:60px 72px 40px;background:{t["bg"]};color:#fff;display:flex;flex-direction:column;gap:34px">'
+    return (f'<div style="margin:calc(-1 * var(--pt)) calc(-1 * var(--pr)) 0 calc(-1 * var(--pl));padding:var(--pt) var(--pr) 40px var(--pl);background:{t["bg"]};color:#fff;display:flex;flex-direction:column;gap:34px">'
             f'{top(t, s)}<div>'
             f'{U(64, "THE WEEK IN K-POP", "letter-spacing:-1px")}</div><span style="font-weight:700;font-size:28px;margin-top:-14px">{e(s.get("date", ""))}</span></div>')
 

@@ -42,5 +42,41 @@
  ],
  "theme": "auto",
  "reddit": null,
- "pinterest": null
+ "pinterest": null,
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "title": "2 impossible choices. Comment your letters."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 4,
+   "fx": "timer",
+   "set": {
+    "left": "Round 1 of 2"
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 4,
+   "fx": "timer",
+   "set": {
+    "left": "Round 2 of 2"
+   }
+  },
+  {
+   "slide": {
+    "kind": "question",
+    "kicker": "YOUR TURN",
+    "question": "Comment your 2 letters",
+    "sub": "Then play the full quiz.",
+    "source": "Stray Kids discography",
+    "path": "kpopquiz.org/stray-kids-quiz"
+   },
+   "dur": 3
+  }
+ ]
 }

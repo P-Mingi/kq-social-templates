@@ -30,5 +30,50 @@
  ],
  "theme": "auto",
  "reddit": null,
- "pinterest": null
+ "pinterest": null,
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "body": "Read the clues, comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.0,
+   "set": {
+    "show": 1,
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.0,
+   "set": {
+    "show": 2,
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.4,
+   "set": {
+    "show": 3,
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 3,
+   "fx": "countdown",
+   "set": {
+    "note": "Comment your guess before the answer."
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 3.5
+  }
+ ]
 }
