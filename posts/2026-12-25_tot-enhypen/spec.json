@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-25_tot-enhypen",
+ "instagram": [
+  {
+   "kind": "tot_cover",
+   "tag": "ENHYPEN EDITION",
+   "title": "3 impossible choices. Comment your 3 letters.",
+   "left": "Pick A or B each round",
+   "cta": "Swipe to play"
+  },
+  {
+   "kind": "tot_round",
+   "kicker": "ROUND 1",
+   "question": "Which title track?",
+   "a": [
+    "Given-Taken",
+    "Border: Day One (2020)"
+   ],
+   "b": [
+    "No Doubt",
+    "Romance: Untold -Daydream- (2024)"
+   ],
+   "sub": "Comment A or B.",
+   "left": "Round 1 of 3"
+  },
+  {
+   "kind": "tot_round",
+   "kicker": "ROUND 2",
+   "question": "Which title track?",
+   "a": [
+    "Bite Me",
+    "Dark Blood (2023)"
+   ],
+   "b": [
+    "Sweet Venom",
+    "Orange Blood (2023)"
+   ],
+   "sub": "Comment A or B.",
+   "left": "Round 2 of 3"
+  },
+  {
+   "kind": "tot_round",
+   "kicker": "ROUND 3",
+   "question": "Which title track?",
+   "a": [
+    "Drunk-Dazed",
+    "Border: Carnival (2021)"
+   ],
+   "b": [
+    "Knife",
+    "The Sin: Vanish (2026)"
+   ],
+   "sub": "Comment A or B.",
+   "left": "Round 3 of 3",
+   "right": "kpopquiz.org/enhypen-quiz"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": {
+  "kicker": "THIS OR THAT",
+  "question": "ENHYPEN title tracks: Bite Me or Sweet Venom?",
+  "path": "kpopquiz.org/enhypen-quiz",
+  "size": 80
+ },
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "title": "2 impossible choices. Comment your letters."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 4,
+   "fx": "timer",
+   "set": {
+    "left": "Round 1 of 2"
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 4,
+   "fx": "timer",
+   "set": {
+    "left": "Round 2 of 2"
+   }
+  },
+  {
+   "slide": {
+    "kind": "question",
+    "kicker": "YOUR TURN",
+    "question": "Comment your 2 letters",
+    "sub": "Then play the full quiz.",
+    "source": "ENHYPEN discography, Wikipedia",
+    "path": "kpopquiz.org/enhypen-quiz"
+   },
+   "dur": 3
+  }
+ ]
+}
