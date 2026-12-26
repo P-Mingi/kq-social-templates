@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-26_order-blackpink",
+ "instagram": [
+  {
+   "kind": "order_cover",
+   "tag": "PUT IT IN ORDER",
+   "title": "4 BLACKPINK singles to put in order",
+   "body": "Oldest to newest. Comment your order, then swipe.",
+   "source": "Wikipedia",
+   "cta": "Swipe"
+  },
+  {
+   "kind": "order_tiles",
+   "title": "In what order?",
+   "items": [
+    [
+     "A",
+     "How You Like That"
+    ],
+    [
+     "B",
+     "Pink Venom"
+    ],
+    [
+     "C",
+     "Playing with Fire"
+    ],
+    [
+     "D",
+     "Ddu-Du Ddu-Du"
+    ]
+   ],
+   "note": "Oldest to newest. Comment your order, like B A D C.",
+   "source": "Wikipedia"
+  },
+  {
+   "kind": "order_timeline",
+   "answer": "C, D, A, B",
+   "rows": [
+    [
+     "Playing with Fire",
+     "November 2016"
+    ],
+    [
+     "Ddu-Du Ddu-Du",
+     "June 2018"
+    ],
+    [
+     "How You Like That",
+     "June 2020"
+    ],
+    [
+     "Pink Venom",
+     "August 2022"
+    ]
+   ],
+   "source": "Wikipedia",
+   "right": "kpopquiz.org/blackpink-quiz"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": {
+  "kicker": "PUT IT IN ORDER",
+  "question": "Oldest to newest: How You Like That, Pink Venom, Playing with Fire, Ddu-Du Ddu-Du?",
+  "path": "kpopquiz.org/blackpink-quiz",
+  "size": 68
+ },
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "body": "Oldest to newest. Comment your order before the answer."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 3,
+   "fx": "countdown"
+  },
+  {
+   "ig": 3,
+   "dur": 1.2,
+   "set": {
+    "show": 1
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 1.2,
+   "set": {
+    "show": 2
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 1.2,
+   "set": {
+    "show": 3
+   }
+  },
+  {
+   "ig": 3,
+   "dur": 2.5
+  }
+ ]
+}
