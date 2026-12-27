@@ -47,7 +47,7 @@ Règles communes: chaque fait a sa source (admise), titres de chansons seulement
 **Dimanche, Week in K-pop**
 ![recap](7-dimanche-week-recap/apercu.jpg)
 
-## Vidéo verticale (validée le 24/12/2026)
+## Vidéo verticale (validée le 24/12/2026, retirée du daily le 27/12/2026: à la main, sur demande)
 
 Une vidéo originale par jour, tirée du post du jour, 1080x1920, 11 à 16 secondes, sans son. Le même fichier part sur 4 plateformes. Rendu: `python3 video.py spec.json dossier` (liste des scènes dans le champ "video" du spec du jour).
 
