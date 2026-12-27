@@ -21,6 +21,9 @@ sources:
   - name: Wikipedia, Hoshi X Woozi
     date: 2026-12-26
     url: https://en.wikipedia.org/wiki/Hoshi_X_Woozi
+  - name: Sports Kyunghyang
+    date: 2026-12-01
+    url: https://sports.khan.co.kr/en/article/202612011055007/
 status: draft
 ---
 
@@ -57,7 +60,7 @@ Hoshi enlisted for his military service on September 16, 2025 ([Wikipedia](https
 
 ## What's next
 
-Hoshi's scheduled discharge date is March 15, 2027 ([Wikipedia](https://en.wikipedia.org/wiki/Hoshi_(South_Korean_singer))).
+Hoshi was discharged from the military on November 30, 2026 ([Sports Kyunghyang](https://sports.khan.co.kr/en/article/202612011055007/)). No new release has been announced in the reports cited here.
 
 ## Test yourself
 
@@ -70,3 +73,4 @@ How well do you know SEVENTEEN? [Play the SEVENTEEN quiz](https://kpopquiz.org/s
 - Wikipedia, Hoshi: https://en.wikipedia.org/wiki/Hoshi_(South_Korean_singer)
 - Wikipedia, Seventeen: https://en.wikipedia.org/wiki/Seventeen_(South_Korean_band)
 - Wikipedia, Hoshi X Woozi: https://en.wikipedia.org/wiki/Hoshi_X_Woozi
+- Sports Kyunghyang, December 1, 2026: https://sports.khan.co.kr/en/article/202612011055007/

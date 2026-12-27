@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-27_week-recap",
+ "instagram": [
+  {
+   "kind": "week_cover",
+   "date": "Dec 21 to 27",
+   "title": "3 stories not to miss",
+   "body": "The news we covered this week, in one swipe.",
+   "source": "Korea Times, Soompi, Korea Herald",
+   "cta": "Swipe"
+  },
+  {
+   "kind": "week_list",
+   "date": "Dec 21 to 27",
+   "rows": [
+    [
+     "Lee Know",
+     "Solo album KNOW out Jan 19"
+    ],
+    [
+     "IVE",
+     "Two shows at MUFG Stadium, July 2027"
+    ],
+    [
+     "Hoshi",
+     "Surprise song TTEOKBOKKI on Dec 25"
+    ]
+   ],
+   "source": "Korea Times, Soompi, Korea Herald"
+  },
+  {
+   "kind": "week_vote",
+   "question": "Which story is your favorite?",
+   "options": [
+    "Lee Know solo",
+    "IVE stadium",
+    "Hoshi's TTEOKBOKKI"
+   ],
+   "sub": "Comment 1, 2 or 3.",
+   "source": "Korea Times, Soompi, Korea Herald",
+   "path": "kpopquiz.org"
+  }
+ ],
+ "theme": "auto",
+ "reddit": "cover",
+ "pinterest": {
+  "kicker": "STRAY KIDS QUIZ",
+  "question": "What was Stray Kids' official debut EP?",
+  "path": "kpopquiz.org/stray-kids-quiz"
+ },
+ "video": [
+  {
+   "ig": 1,
+   "dur": 2.5,
+   "set": {
+    "body": "The news we covered this week."
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 1.6,
+   "set": {
+    "show": 1
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 1.6,
+   "set": {
+    "show": 2
+   }
+  },
+  {
+   "ig": 2,
+   "dur": 2.5
+  },
+  {
+   "ig": 3,
+   "dur": 3
+  }
+ ]
+}
