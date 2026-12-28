@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-28_quiz-txt",
+ "instagram": [
+  {
+   "kind": "cover",
+   "tag": "K-POP QUIZ",
+   "title": "Only real MOA get 4/4",
+   "body": "Four TXT questions. Answer in your head, swipe to check.",
+   "source": "on each answer slide",
+   "cta": "Swipe to start"
+  },
+  {
+   "kind": "list",
+   "tag": "QUESTION 1",
+   "title": "Which company formed TXT?",
+   "rows": [
+    [
+     "A. SM Entertainment",
+     ""
+    ],
+    [
+     "B. JYP Entertainment",
+     ""
+    ],
+    [
+     "C. Big Hit Entertainment",
+     ""
+    ],
+    [
+     "D. YG Entertainment",
+     ""
+    ]
+   ],
+   "note": "",
+   "source": "Wikipedia"
+  },
+  {
+   "kind": "question",
+   "kicker": "ANSWER 1",
+   "question": "C. Big Hit",
+   "sub": "TXT, short for Tomorrow X Together, is a boy band formed by Big Hit Entertainment.",
+   "source": "Wikipedia",
+   "path": "Swipe"
+  },
+  {
+   "kind": "list",
+   "tag": "QUESTION 2",
+   "title": "When did TXT debut?",
+   "rows": [
+    [
+     "A. March 2018",
+     ""
+    ],
+    [
+     "B. March 2019",
+     ""
+    ],
+    [
+     "C. March 2020",
+     ""
+    ],
+    [
+     "D. March 2021",
+     ""
+    ]
+   ],
+   "note": "",
+   "source": "Wikipedia"
+  },
+  {
+   "kind": "question",
+   "kicker": "ANSWER 2",
+   "question": "B. March 2019",
+   "sub": "TXT debuted on March 4, 2019, with the EP The Dream Chapter: Star.",
+   "source": "Wikipedia",
+   "path": "Swipe"
+  },
+  {
+   "kind": "list",
+   "tag": "QUESTION 3",
+   "title": "Which song led TXT's debut EP?",
+   "rows": [
+    [
+     "A. Blue Hour",
+     ""
+    ],
+    [
+     "B. Deja Vu",
+     ""
+    ],
+    [
+     "C. Sugar Rush Ride",
+     ""
+    ],
+    [
+     "D. Crown",
+     ""
+    ]
+   ],
+   "note": "",
+   "source": "Wikipedia"
+  },
+  {
+   "kind": "question",
+   "kicker": "ANSWER 3",
+   "question": "D. Crown",
+   "sub": "Crown was the lead single of The Dream Chapter: Star.",
+   "source": "Wikipedia",
+   "path": "Swipe"
+  },
+  {
+   "kind": "list",
+   "tag": "QUESTION 4",
+   "title": "TXT's first studio album?",
+   "rows": [
+    [
+     "A. The Dream Chapter: Magic",
+     ""
+    ],
+    [
+     "B. The Dream Chapter: Star",
+     ""
+    ],
+    [
+     "C. The Dream Chapter: Eternity",
+     ""
+    ],
+    [
+     "D. The Chaos Chapter: Freeze",
+     ""
+    ]
+   ],
+   "note": "",
+   "source": "Wikipedia"
+  },
+  {
+   "kind": "question",
+   "kicker": "ANSWER 4",
+   "question": "A. The Dream Chapter: Magic",
+   "sub": "It was released on October 21, 2019.",
+   "source": "Wikipedia",
+   "path": "Swipe"
+  },
+  {
+   "kind": "question",
+   "kicker": "YOUR SCORE",
+   "question": "How many did you get?",
+   "sub": "Count your right answers out of 4.",
+   "source": "Wikipedia",
+   "path": "Comment your score /4"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": {
+  "kicker": "TXT QUIZ",
+  "question": "Which song led TXT's debut EP?",
+  "path": "kpopquiz.org/txt-quiz"
+ }
+}
