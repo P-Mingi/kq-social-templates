@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-29_babymonster-kaohsiung",
+ "theme": "auto",
+ "instagram": [
+  {
+   "kind": "cover",
+   "date": "29 Dec 2026",
+   "tag": "K-POP NEWS",
+   "title": "BABYMONSTER's tour adds Kaohsiung dates",
+   "body": "April 29 and 30, 2027 take the CHOOM tour to 46 concerts in 27 cities.",
+   "source": "Korea Herald, Sports Kyunghyang",
+   "cta": "Swipe for the details",
+   "title_size": 84
+  },
+  {
+   "kind": "list",
+   "date": "29 Dec 2026",
+   "tag": "K-POP NEWS",
+   "title": "Key facts",
+   "rows": [
+    [
+     "April 29 and 30, 2027",
+     "Kaohsiung Arena, Taiwan"
+    ],
+    [
+     "46 concerts",
+     "27 cities, their largest tour so far"
+    ],
+    [
+     "Asian encore leg",
+     "Saitama, Kaohsiung, then Seoul"
+    ],
+    [
+     "Coachella 2027",
+     "California, in April"
+    ]
+   ],
+   "note": "First tour Hello Monsters: 32 shows in 20 cities.",
+   "source": "Korea Herald, Sports Kyunghyang"
+  },
+  {
+   "kind": "question",
+   "date": "29 Dec 2026",
+   "kicker": "YOUR TURN",
+   "question": "Which song do you want to hear in Kaohsiung?",
+   "sub": "Comment your pick for the April shows.",
+   "source": "Korea Herald, Sports Kyunghyang",
+   "path": "kpopquiz.org/babymonster-quiz"
+  }
+ ],
+ "reddit": "cover",
+ "pinterest": {
+  "kicker": "BABYMONSTER QUIZ",
+  "question": "What was BABYMONSTER's first studio album?",
+  "path": "kpopquiz.org/babymonster-quiz",
+  "size": 70
+ }
+}
