@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-30_dyk-twice",
+ "instagram": [
+  {
+   "kind": "dyk_cover",
+   "title": "3 TWICE facts to know",
+   "body": "A TV show, a name, a fandom. All sourced.",
+   "source": "on each slide",
+   "cta": "Swipe"
+  },
+  {
+   "kind": "dyk_fact",
+   "n": "01",
+   "title": "TWICE was formed on a TV show",
+   "body": "It was Sixteen, which aired on Mnet in 2015.",
+   "source": "Wikipedia",
+   "left": "Fact 1 of 3"
+  },
+  {
+   "kind": "dyk_fact",
+   "n": "02",
+   "title": "The name is about touching hearts",
+   "body": "Picked by J. Y. Park: the group touches hearts once through the ears, and again through the eyes.",
+   "source": "Wikipedia",
+   "left": "Fact 2 of 3"
+  },
+  {
+   "kind": "dyk_fact",
+   "n": "03",
+   "title": "Their fans are called ONCE",
+   "body": "It is linked to a 2015 statement by the members: love us once, get twice the love back.",
+   "source": "Wikipedia",
+   "left": "Fact 3 of 3",
+   "right": "kpopquiz.org/twice-quiz"
+  }
+ ],
+ "theme": "auto",
+ "reddit": null,
+ "pinterest": {
+  "kicker": "DID YOU KNOW?",
+  "question": "Which TV show formed TWICE in 2015?",
+  "path": "kpopquiz.org/twice-quiz",
+  "size": 80
+ }
+}
